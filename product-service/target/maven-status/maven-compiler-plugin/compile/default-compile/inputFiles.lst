@@ -1,0 +1,10 @@
+D:\LTW\microservice-demo\product-service\src\main\java\com\example\productservice\config\DataInitializer.java
+D:\LTW\microservice-demo\product-service\src\main\java\com\example\productservice\controller\ProductController.java
+D:\LTW\microservice-demo\product-service\src\main\java\com\example\productservice\dto\ProductRequest.java
+D:\LTW\microservice-demo\product-service\src\main\java\com\example\productservice\dto\ProductResponse.java
+D:\LTW\microservice-demo\product-service\src\main\java\com\example\productservice\entity\Category.java
+D:\LTW\microservice-demo\product-service\src\main\java\com\example\productservice\entity\Product.java
+D:\LTW\microservice-demo\product-service\src\main\java\com\example\productservice\ProductServiceApplication.java
+D:\LTW\microservice-demo\product-service\src\main\java\com\example\productservice\repository\CategoryRepository.java
+D:\LTW\microservice-demo\product-service\src\main\java\com\example\productservice\repository\ProductRepository.java
+D:\LTW\microservice-demo\product-service\src\main\java\com\example\productservice\service\ProductService.java

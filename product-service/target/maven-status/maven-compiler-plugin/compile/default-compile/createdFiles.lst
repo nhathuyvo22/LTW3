@@ -1,0 +1,10 @@
+com\example\productservice\controller\ProductController.class
+com\example\productservice\config\DataInitializer.class
+com\example\productservice\dto\ProductRequest.class
+com\example\productservice\entity\Category.class
+com\example\productservice\ProductServiceApplication.class
+com\example\productservice\dto\ProductResponse.class
+com\example\productservice\repository\ProductRepository.class
+com\example\productservice\repository\CategoryRepository.class
+com\example\productservice\service\ProductService.class
+com\example\productservice\entity\Product.class

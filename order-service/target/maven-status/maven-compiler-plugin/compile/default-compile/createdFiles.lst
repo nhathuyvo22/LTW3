@@ -1,0 +1,17 @@
+com\example\orderservice\config\GlobalExceptionHandler.class
+com\example\orderservice\dto\OrderItemRequest.class
+com\example\orderservice\dto\OrderItemResponse.class
+com\example\orderservice\OrderServiceApplication.class
+com\example\orderservice\dto\OrderResponse.class
+com\example\orderservice\dto\UserDto.class
+com\example\orderservice\client\ProductClient.class
+com\example\orderservice\controller\OrderController.class
+com\example\orderservice\entity\OrderItem.class
+com\example\orderservice\config\RestTemplateConfig.class
+com\example\orderservice\entity\Order.class
+com\example\orderservice\dto\OrderRequest.class
+com\example\orderservice\client\ProductServiceClient.class
+com\example\orderservice\dto\ProductDto.class
+com\example\orderservice\repository\OrderRepository.class
+com\example\orderservice\client\UserClient.class
+com\example\orderservice\service\OrderService.class
