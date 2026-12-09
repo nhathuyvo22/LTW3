@@ -1,0 +1,4 @@
+com\example\notificationservice\dto\OrderCreatedEvent.class
+com\example\notificationservice\config\RabbitMQConfig.class
+com\example\notificationservice\consumer\OrderNotificationConsumer.class
+com\example\notificationservice\NotificationServiceApplication.class

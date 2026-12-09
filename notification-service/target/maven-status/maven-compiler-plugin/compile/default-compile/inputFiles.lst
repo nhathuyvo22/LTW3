@@ -1,0 +1,4 @@
+D:\LTW\microservice-demo\notification-service\src\main\java\com\example\notificationservice\config\RabbitMQConfig.java
+D:\LTW\microservice-demo\notification-service\src\main\java\com\example\notificationservice\consumer\OrderNotificationConsumer.java
+D:\LTW\microservice-demo\notification-service\src\main\java\com\example\notificationservice\dto\OrderCreatedEvent.java
+D:\LTW\microservice-demo\notification-service\src\main\java\com\example\notificationservice\NotificationServiceApplication.java
