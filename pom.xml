@@ -12,6 +12,7 @@
     <packaging>pom</packaging>
     <name>microservice-demo</name>
     <modules>
+        <module>eureka-server</module>
         <module>product-service</module>
         <module>order-service</module>
         <module>user-service</module>

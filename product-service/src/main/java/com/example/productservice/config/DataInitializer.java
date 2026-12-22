@@ -16,6 +16,11 @@ public class DataInitializer {
     @Bean
     public CommandLineRunner initProductData(CategoryRepository categoryRepository, ProductRepository productRepository) {
         return args -> {
+            if (categoryRepository.count() > 0 || productRepository.count() > 0) {
+                System.out.println(">>> [Product Service] Data already exists, skipping sample data initialization.");
+                return;
+            }
+
             Category electronics = categoryRepository.save(new Category("Electronics", "Thiết bị điện tử"));
             Category accessories = categoryRepository.save(new Category("Accessories", "Phụ kiện công nghệ"));
 

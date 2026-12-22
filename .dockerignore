@@ -1,0 +1,11 @@
+# Exclude VCS, secrets, IDE metadata, and logs.
+# IMPORTANT: Do NOT exclude target/ because Dockerfiles copy target/<service>-*.jar.
+.git/
+.github/
+.idea/
+.vscode/
+.env
+**/.env
+*.log
+*.md
+*.docx

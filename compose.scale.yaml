@@ -1,0 +1,7 @@
+# Override file for Lab 5 scaling test:
+# docker compose -f compose.yaml -f compose.scale.yaml up -d --scale product-service=2
+services:
+  product-service:
+    ports: !reset []
+    expose:
+      - "8081"
